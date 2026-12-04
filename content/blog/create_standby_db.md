@@ -109,7 +109,7 @@ alter database add standby thread ... logfile ... size ...
 select thread#, group#, bytes from v$standby_log order by 1, 2;
 ```
 
-So will will run on the primary database:
+So you will run on the primary database:
 ```
 SQL> select thread# thr, group# grp, bytes from v$log order by 1,2;
 
